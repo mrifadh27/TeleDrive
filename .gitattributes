@@ -1,0 +1,8 @@
+* text=auto
+*.keystore binary
+*.jar binary
+*.png binary
+*.jks binary
+gradlew text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
